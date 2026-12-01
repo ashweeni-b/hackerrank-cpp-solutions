@@ -9,6 +9,7 @@ A collection of solutions to C++ programming challenges solved on HackerRank whi
     | Problem | Solution |
     | --- | --- |
     | Say "Hello, World!" with C++ | [Solution](/introduction/hello_world.cpp) |
+    | Input and Output | [Solution](/introduction/input_output.cpp) |
 
 ### Purpose
 
