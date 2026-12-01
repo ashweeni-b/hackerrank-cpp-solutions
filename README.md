@@ -11,6 +11,7 @@ A collection of solutions to C++ programming challenges solved on HackerRank whi
     | Say "Hello, World!" with C++ | [Solution](/introduction/hello_world.cpp) |
     | Input and Output | [Solution](/introduction/input_output.cpp) |
     | Basic Data Type | [Solution](/introduction/basic_data_type.cpp) |
+    | Conditional Statements | [Solution](/introduction/conditionals.cpp) |
 
 ### Purpose
 
